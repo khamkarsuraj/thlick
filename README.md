@@ -8,9 +8,18 @@
 
 A native macOS menu bar utility that plays mechanical keyboard sounds as you type in any app.
 
+<a href="https://apps.apple.com/app/id6831892172"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-mac-app-store/black/en-us" alt="Download on the Mac App Store" height="40"></a>
+
+## Install
+
+- **Mac App Store:** [Thlick on the Mac App Store](https://apps.apple.com/app/id6831892172).
+- **Direct download:** a signed, notarized DMG from [thlick.com](https://thlick.com) or [Releases](https://github.com/khamkarsuraj/thlick/releases).
+
+Both need macOS 13 Ventura or later and run on Apple silicon and Intel.
+
 ## Status
 
-Early v1.0 development.
+v1.0 is on the Mac App Store. Work continues on the items marked Not started.
 
 | Area | State |
 | --- | --- |
@@ -31,7 +40,7 @@ Early v1.0 development.
 | In-house recordings for the 4 profiles | Not started (#49), then re-measure memory (#86) |
 | Update check with Sparkle | Not started (#77) |
 | Key-up sounds | Not started (#82) |
-| App Store listing, TestFlight and submission | Not started (#81) |
+| App Store listing, TestFlight and submission | Done (#81) |
 
 ## Build and run
 
