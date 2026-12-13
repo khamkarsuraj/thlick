@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Thlick</title>
-  <meta name="description" content="Thlick is a macOS menu bar app that plays mechanical keyboard sounds as you type, in any app. Download the DMG.">
+  <meta name="description" content="Thlick is a macOS menu bar app that plays mechanical keyboard sounds as you type, in any app. Get it on the Mac App Store or download the DMG.">
   <link rel="icon" href="favicon.png" type="image/png">
   <meta name="theme-color" content="#000000">
   <meta property="og:title" content="Thlick">
@@ -292,6 +292,9 @@
       <a id="download" href="https://github.com/khamkarsuraj/thlick/releases/download/v1.0.0-beta.3/Thlick-1.0.0-beta.3.dmg" class="btn" download>
         <span class="glyph">&#9654;</span>Download the DMG <span aria-hidden="true">&#8629;</span>
       </a>
+      <a id="appstore" href="https://apps.apple.com/app/id6831892172" class="btn" target="_blank" rel="noopener">
+        <span class="glyph">&#9654;</span>Mac App Store <span aria-hidden="true">&#8599;</span>
+      </a>
       <a class="key" href="https://github.com/khamkarsuraj/thlick/releases">All releases &#8599;</a>
     </div>
     <p class="note">Free and open source. No account, no telemetry.</p>
@@ -351,6 +354,7 @@
       <h2 id="guide-title">Terminal field guide</h2>
       <ul class="kv">
         <li><span class="k"><kbd>D</kbd></span><span class="dots"></span><span class="v">Download the DMG</span></li>
+        <li><span class="k"><kbd>A</kbd></span><span class="dots"></span><span class="v">Open the Mac App Store</span></li>
         <li><span class="k"><kbd>C</kbd> <kbd>1</kbd>&ndash;<kbd>5</kbd></span><span class="dots"></span><span class="v">Phosphor colour</span></li>
         <li><span class="k"><kbd>T</kbd></span><span class="dots"></span><span class="v">Raster on / off</span></li>
         <li><span class="k"><kbd>G</kbd></span><span class="dots"></span><span class="v">Source on GitHub</span></li>
@@ -362,6 +366,7 @@
 
   <footer>
     <nav aria-label="Links">
+      <a class="key" href="https://apps.apple.com/app/id6831892172" target="_blank" rel="noopener">Mac App Store &#8599;</a>
       <a class="key" href="https://github.com/khamkarsuraj/thlick">Source on GitHub &#8599;</a>
       <a class="key" href="https://github.com/khamkarsuraj/thlick/issues">Issues &#8599;</a>
       <a class="key" href="https://github.com/khamkarsuraj/thlick/releases">Releases &#8599;</a>
@@ -409,6 +414,7 @@
     if (e.metaKey || e.ctrlKey || e.altKey || e.target.closest("input, textarea")) return;
     const k = e.key.toLowerCase();
     if (k === "d") { $("download").click(); say("Downloading"); }
+    else if (k === "a") { $("appstore").click(); say("Opening the Mac App Store"); }
     else if (k === "c") $("phosphor").click();
     else if (k === "t") $("crt").click();
     else if (k === "g") window.open(`https://github.com/${REPO}`, "_blank", "noopener");
